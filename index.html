@@ -226,37 +226,9 @@
         gap: 52px;
       }
       .hero-copy { position: relative; z-index: 1; padding-block: 26px; }
-      .availability {
-        display: inline-flex;
-        align-items: center;
-        gap: 10px;
-        padding: 9px 13px;
-        border: 1px solid rgba(22, 76, 59, .17);
-        border-radius: 999px;
-        background: rgba(255,255,255,.55);
-        color: var(--green);
-        font-size: .76rem;
-        font-weight: 700;
-      }
-      .availability-dot {
-        position: relative;
-        width: 8px;
-        height: 8px;
-        border-radius: 50%;
-        background: #62a96c;
-      }
-      .availability-dot::after {
-        position: absolute;
-        inset: -4px;
-        border: 1px solid rgba(98,169,108,.5);
-        border-radius: 50%;
-        animation: pulse 2s infinite;
-        content: "";
-      }
-      @keyframes pulse { 50% { transform: scale(1.5); opacity: 0; } }
       .hero h1 {
         max-width: 700px;
-        margin: 27px 0 20px;
+        margin: 0 0 20px;
         font-family: var(--display);
         font-size: clamp(4.5rem, 8.6vw, 8.4rem);
         font-weight: 500;
@@ -401,35 +373,6 @@
         text-transform: uppercase;
       }
       .hero-scroll::after { width: 28px; height: 1px; background: var(--muted); content: ""; }
-
-      /* Marquee */
-      .marquee {
-        overflow: hidden;
-        border-block: 1px solid var(--line);
-        background: #efede5;
-      }
-      .marquee-track {
-        display: flex;
-        width: max-content;
-        align-items: center;
-        gap: 30px;
-        padding: 18px 0;
-        animation: drift 35s linear infinite;
-      }
-      .marquee:hover .marquee-track { animation-play-state: paused; }
-      .marquee-item {
-        display: inline-flex;
-        align-items: center;
-        gap: 30px;
-        color: #506056;
-        font-family: var(--display);
-        font-size: .82rem;
-        font-weight: 700;
-        letter-spacing: .08em;
-        text-transform: uppercase;
-      }
-      .marquee-item::after { color: var(--orange); font-size: 1.1rem; content: "✳"; }
-      @keyframes drift { to { transform: translateX(-50%); } }
 
       /* About */
       .about-grid {
@@ -748,7 +691,7 @@
         .hero { padding: 48px 0 62px; }
         .hero-grid { grid-template-columns: 1fr; gap: 28px; }
         .hero-copy { padding: 0; }
-        .hero h1 { margin-top: 24px; font-size: clamp(4.2rem, 17vw, 7.1rem); }
+        .hero h1 { font-size: clamp(4.2rem, 17vw, 7.1rem); }
         .hero-intro { max-width: 460px; font-size: 1rem; }
         .hero-meta { gap: 14px 20px; margin-top: 27px; }
         .hero-art { min-height: min(112vw, 450px); margin: 0 5px 6px; }
@@ -757,7 +700,6 @@
         .art-stamp { top: 8%; right: 0; }
         .art-caption { bottom: 20px; left: 12%; }
         .hero-scroll { display: none; }
-        .marquee-track { padding-block: 15px; }
         .about-grid { grid-template-columns: 1fr; gap: 25px; }
         .about-aside { min-height: 175px; }
         .about-number { top: 0; font-size: 8.5rem; }
@@ -819,7 +761,6 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-grid wrap">
           <div class="hero-copy">
-            <p class="availability"><span class="availability-dot" aria-hidden="true"></span> Disponible pour un stage · fév. — mars 2027</p>
             <h1 id="hero-title"><span>Des idées</span><span class="accent">en mouvement.</span></h1>
             <p class="hero-intro">Je suis Fabio, étudiant en Information-Communication à Toulouse. J’imagine des contenus qui racontent juste, des stratégies qui rassemblent et des expériences digitales qui font sens.</p>
             <div class="hero-actions">
@@ -831,9 +772,9 @@
               <span><b>Toulouse</b> · France</span>
             </div>
           </div>
-          <div class="hero-art" aria-label="Ambiance visuelle créative">
+          <div class="hero-art" aria-label="Portrait de Fabio Rumiel">
             <div class="art-frame">
-              <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Espace de travail lumineux, propice aux idées et à la création" fetchpriority="high">
+              <img src="assets/fabio-rumiel-cv.jpg" alt="Portrait de Fabio Rumiel" fetchpriority="high">
             </div>
             <span class="art-stamp">curiosité<br>en premier</span>
             <div class="art-note">
@@ -845,13 +786,6 @@
         </div>
         <a class="hero-scroll" href="#apropos">Défiler</a>
       </section>
-
-      <div class="marquee" aria-label="Domaines de compétence">
-        <div class="marquee-track" aria-hidden="true">
-          <span class="marquee-item">Stratégie éditoriale</span><span class="marquee-item">Création de contenu</span><span class="marquee-item">Social media</span><span class="marquee-item">Web analytics</span><span class="marquee-item">Communication visuelle</span>
-          <span class="marquee-item">Stratégie éditoriale</span><span class="marquee-item">Création de contenu</span><span class="marquee-item">Social media</span><span class="marquee-item">Web analytics</span><span class="marquee-item">Communication visuelle</span>
-        </div>
-      </div>
 
       <section class="section wrap" id="apropos" aria-labelledby="about-title">
         <div class="about-grid">
